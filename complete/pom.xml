@@ -12,5 +12,8 @@
         <module>library</module>
         <module>application</module>
     </modules>
+	<properties>
+		<maven.compiler.release>25</maven.compiler.release>
+	</properties>
 
 </project>
